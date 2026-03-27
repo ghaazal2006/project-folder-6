@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlight Robot Rentals</title>
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header class="top-bar">
+        <img src="images/robot.jpg" alt="robot image">
+        <div>
+            <h1>Starlight Robot Rentals</h1>
+            <p class="subtitle">Choose your robot and see the rental cost</p>
+        </div>
+    </header>
+
+    <main class="content-box">
+        <h2>Rental Cost Calculator</h2>
+
+        <p class="intro-text">
+            We currently offer two robot models for daily rental.
+        </p>
+
+        <ul class="price-list">
+            <li>Model Crystal — $135 per day</li>
+            <li>Model Galaxy — $220 per day</li>
+        </ul>
+
+        <section class="result-box">
+            <p>
+                You selected
+                <span id="model-text">Model Crystal</span>
+                for
+                <span id="duration-text">0</span>
+                day(s).
+            </p>
+
+            <p>
+                Total rental cost:
+                $<span id="calculated-cost">0.00</span>
+            </p>
+        </section>
+
+        <div class="button-row">
+            <button id="model-button">Switch Model</button>
+            <button id="duration-button">Choose Days</button>
+        </div>
+
+        <p class="note-text">
+            Thank you for checking our robot rental options.
+        </p>
+    </main>
+
+    <footer class="page-footer">
+        <p>Starlight Robot Rentals Demo</p>
+    </footer>
+
+    <script src="scripts/scripts.js"></script>
+</body>
+</html>

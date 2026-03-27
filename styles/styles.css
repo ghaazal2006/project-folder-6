@@ -1,0 +1,104 @@
+body {
+    background: linear-gradient(to bottom, #ffffff, #f698d5, #df21e2);
+    font-family: Arial, sans-serif;
+    color: #b40a95;
+    width: 860px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 2px solid #a668d8;
+}
+
+.top-bar img {
+    width: 110px;
+    height: auto;
+    border-radius: 12px;
+    border: 2px solid white;
+}
+
+h1 {
+    font-size: 32px;
+    color: #240044;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #5900ac;
+}
+
+.content-box {
+    background-color: rgba(255, 218, 249, 0.65);
+    margin-top: 24px;
+    padding: 28px;
+    border-radius: 18px;
+    border: 2px solid #f1c6f9;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 16px;
+    color: #a3008b;
+}
+
+.intro-text,
+.note-text,
+.price-list li,
+.result-box p {
+    font-size: 16px;
+    line-height: 30px;
+}
+
+.price-list {
+    margin: 18px 0 22px 24px;
+}
+
+.result-box {
+    background-color: #fff7fb;
+    border: 2px solid #f9a8d4;
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 22px;
+}
+
+#model-text,
+#duration-text,
+#calculated-cost {
+    color: #c026d3;
+    font-weight: bold;
+}
+
+.button-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #c1006ab5;
+    color: #ab0658;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 12px 18px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d639c4;
+}
+
+.page-footer {
+    margin-top: 24px;
+    padding: 14px 0;
+    text-align: center;
+    border-top: 2px solid #d639c4;
+    font-size: 13px;
+    color: #33005c;
+}
